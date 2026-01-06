@@ -1,14 +1,14 @@
-# Singleton Design Pattern - Office Printer Example
+# 🏗 Singleton Design Pattern - Office Printer Example
 
 ## Overview
 This project demonstrates the **Singleton Design Pattern** in C#, using an office printer system as a practical example. The pattern ensures that only one instance of a class exists throughout the application's lifetime.
 
-## Key Concepts
+## 🔑 Key Concepts
 
 ### What is the Singleton Pattern?
 The Singleton pattern restricts a class to have only a single instance and provides a global point of access to that instance. This is useful for managing shared resources like printers, database connections, or configuration managers.
 
-### Implementation Details
+### 💻 Implementation Details
 
 **Private Static Variable**
 - `_instance`: Holds the single instance of `OfficePrinter`
