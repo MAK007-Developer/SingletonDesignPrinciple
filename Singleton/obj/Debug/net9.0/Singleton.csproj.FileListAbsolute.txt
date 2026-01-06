@@ -1,0 +1,14 @@
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\bin\Debug\net9.0\Singleton.exe
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\bin\Debug\net9.0\Singleton.deps.json
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\bin\Debug\net9.0\Singleton.runtimeconfig.json
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\bin\Debug\net9.0\Singleton.dll
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\bin\Debug\net9.0\Singleton.pdb
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.GeneratedMSBuildEditorConfig.editorconfig
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.AssemblyInfoInputs.cache
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.AssemblyInfo.cs
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.csproj.CoreCompileInputs.cache
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.dll
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\refint\Singleton.dll
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.pdb
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\Singleton.genruntimeconfig.cache
+D:\VSC Projecs\.NET Projects\SingletonDesignPattern\Singleton\obj\Debug\net9.0\ref\Singleton.dll
